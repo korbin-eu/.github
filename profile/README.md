@@ -16,8 +16,16 @@
 
 | Project | |
 |---|---|
-| [**QR Seal**](https://github.com/korbin-eu/qr-seal) | Verifiable QR codes that still work in every camera app. An open standard, draft v0.2. |
+| [**QR Seal**](https://github.com/korbin-eu/qr-seal) | Verifiable QR codes that still work in every camera app. An open standard, post-quantum by default. [Try it live](https://korbin-eu.github.io/qr-seal/) |
+
+### Services
+
+| | |
+|---|---|
+| [**Brand verification**](https://korbin.eu/verify/) | Your company name in green on every QR code you seal, after a check of company registers, trade marks and your right to speak for the company |
 
 ### Talk to us
 
 [korbin.eu](https://korbin.eu) · [hi@korbin.eu](mailto:hi@korbin.eu) · [Telegram](https://t.me/korbin_eu)
+
+<sub>Korbin is the trade name of Sieghart Michielsen, enterprise no. BE 1044.458.386, Antwerp, Belgium.</sub>
